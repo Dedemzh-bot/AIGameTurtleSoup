@@ -1,0 +1,21 @@
+# codegraph 本地索引数据库（纯本地产物，不应提交）
+.codegraph/
+
+# OpenCode 工具运行时会话状态
+.omo/
+
+# 解构师生成的临时谜题中间文件
+_temp_soup.json
+
+# game_master.py 运行后生成的游戏存档
+.game_state.json
+
+# Python 运行缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 操作系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store

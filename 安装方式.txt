@@ -1,0 +1,7 @@
+游戏Skill：
+新开对话框，对OpenClaw说：将你的工作目录设置在“你的安装目录\GameTurtleSoup”，你作为游戏Agent，使用“你的安装目录\GameTurtleSoup\fannygolden”中的skill.md”
+安装完毕之后，对他说开始游戏即可。
+
+录入工具Skill
+新开对话框，于上一个不同对话框，两个agent之间录入会自动对接，不需要人手操作，对OpenClaw说：将你的工作目录设置在“你的安装目录\GameTurtleSoup”，你作为海龟汤录入Agent，使用“你的安装目录\GameTurtleSoup\soup-deconstructor”中的skill.md
+安装完成后，直接对该agent发送汤面汤底就行，他会自动识别内容和海龟汤关键点。
